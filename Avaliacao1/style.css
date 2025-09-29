@@ -1,0 +1,280 @@
+/* Estilos para o corpo da página */
+body {
+    background-color: #e6f7ff;
+    font-family: 'Montserrat', Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Estilos para o cabeçalho */
+header {
+    background-color: #ffd700;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #4b699c;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.formulario-box h3 {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Estilos para a navegação */
+nav a {
+    color: #4b699c;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+/* Estilos para as seções */
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para os títulos de cada seção */
+h2 {
+    color: #008080;
+    border-bottom: 2px solid #008080;
+    padding-bottom: 5px;
+}
+
+/* Estilos para a imagem */
+img {
+    border: 5px solid #4b699c;
+    border-radius: 10px;
+}
+
+/* Estilos para o rodapé */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #4b699c;
+    color: white;
+}
+
+/* Estilos para a tabela */
+#habilidades table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#habilidades th,
+#habilidades td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+#habilidades thead {
+    background-color: #008080;
+    color: white;
+}
+
+#habilidades tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* LAYOUT FLEXBOX PRINCIPAL (FOTO E FORMULÁRIO) */
+.contato-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    /* Alinha os itens pelo topo, resolvendo o problema de desnível */
+    align-items: flex-start;
+
+    padding: 30px 20px;
+    margin-bottom: 20px;
+}
+
+.contato-item {
+    width: 45%;
+    min-width: 300px;
+}
+
+.foto-box {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Estilização da seção de formulário */
+.formulario-box section {
+    box-shadow: none;
+    background-color: transparent;
+    padding: 0;
+}
+
+/* FLEXBOX INTERNO DO FORMULÁRIO (Corrige o layout dos inputs) */
+.formulario-box form {
+    /* Define o formulário como um contêiner flex para organizar os inputs */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    width: 100%;
+}
+
+/* Estiliza cada grupo de label/input para ocupar metade da linha */
+.form-group {
+    width: 48%;
+    /* Ocupa quase metade da linha */
+    margin-bottom: 15px;
+}
+
+/* Faz o input preencher o espaço do grupo */
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Garante que títulos e textarea ocupem a linha toda */
+.formulario-box h3,
+.formulario-box form label,
+.formulario-box textarea {
+    width: 100%;
+    display: block;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+.formulario-box textarea {
+    height: 100px;
+    /* Altura fixa para o textarea */
+}
+
+/* Estilos para o botão */
+form button {
+    padding: 10px 20px;
+    background-color: #4b699c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* PSEUDO-CLASSES E ELEMENTOS */
+nav a:hover {
+    color: #ffd700;
+    border-bottom: 2px solid #ffd700;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #008080;
+    color: white;
+    cursor: pointer;
+}
+
+#hobbies ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#hobbies li::before {
+    content: '🫧';
+    margin-right: 10px;
+    font-size: 1.2em;
+    color: #008080;
+}
+
+::placeholder {
+    color: rgba(0, 128, 128, 0.5);
+    font-style: italic;
+}
+
+/* RESPONSIVIDADE (MEDIA QUERY) */
+@media (max-width: 768px) {
+
+    /* Menu em coluna em telas pequenas */
+    header nav a {
+        display: block;
+        margin: 10px 0;
+        border-bottom: none;
+    }
+
+    /* Redefine o Flexbox para empilhar itens verticalmente */
+    .contato-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Itens Flexbox ocupam a largura total */
+    .contato-item {
+        width: 100%;
+        min-width: auto;
+        margin-bottom: 20px;
+    }
+
+    /* Campos de formulário em coluna total em celular */
+    .form-group {
+        width: 100%;
+    }
+
+    /* Tabela de Habilidades para responsividade */
+    #habilidades table,
+    #habilidades th,
+    #habilidades td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #habilidades th {
+        text-align: center;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px 10px;
+        background-color: #4b699c;
+        color: white;
+    }
+
+    footer address p {
+        margin: 5px 0;
+    }
+
+    .foto-box {
+        text-align: center;
+        padding: 20px;
+
+        /* Ativa o Flexbox dentro do contêiner da foto */
+        display: flex;
+        /* Centraliza as imagens horizontalmente */
+        justify-content: center;
+        /* Permite que as imagens quebrem a linha se não couberem */
+        flex-wrap: wrap;
+    }
+
+    .foto-box img {
+        /* Define a largura de cada imagem para que duas caibam na linha */
+        width: 45%;
+        margin: 5px;
+        /* Adiciona um pequeno espaçamento entre as fotos */
+        height: auto;
+    }
+}
+
+main {
+    padding: 20px;
+}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Bob</title>
+    <link rel="icon" href="imagens/icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Bob Esponja</h1>
+        </div>
+
+        <nav>
+            <a href="#sobre-mim">Sobre Mim</a> |
+            <a href="#hobbies">Hobbies</a> |
+            <a href="#habilidades">Habilidades</a> |
+            <a href="#video-favorito">Meus Vídeos</a> |
+            <a href="#minhas-fotos">Minhas Fotos</a> |
+            <a href="#contato">Contato</a> |
+            <a href="#links">Links</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="sobre-mim">
+            <h2>Sobre Mim</h2>
+            <!-- article -->
+            <article>
+                <p>
+                    Bob Esponja é uma esponja marinha otimista e ingênua, que vive na cidade submarina da Fenda do
+                    Biquíni, trabalha como cozinheiro no restaurante Siri Cascudo e é famoso pela sua personalidade
+                    alegre. Criado pelo educador de ciências marinhas Stephen Hillenburg, o personagem estreou em 1999 e
+                    tornou-se um sucesso internacional, conhecido por suas aventuras com seu melhor amigo Patrick
+                    Estrela e seu vizinho Lula Molusco.
+                </p>
+            </article>
+        </section>
+
+        <section id="hobbies">
+            <h2>Meus Hobbies</h2>
+            <ul>
+                <li>pescar águas-vivas</li>
+                <li>Fazer bolhas</li>
+                <li>Cozinhar no Siri Cascudo</li>
+                <li>Perseguir presas</li>
+                <li>Praticar caratê</li>
+                <li>Fazer o corte da carne enquanto ela grita</li>
+            </ul>
+        </section>
+
+        <!-- seção da tabela -->
+        <section id="habilidades">
+            <h2>Minhas Habilidades</h2>
+            <table>
+                <!-- thead -->
+                <thead>
+                    <tr>
+                        <!-- th com scope="col" -->
+                        <th scope="col">Habilidades</th>
+                        <th scope="col">Nível</th>
+                    </tr>
+                </thead>
+
+                <!-- tbody -->
+                <tbody>
+                    <tr>
+                        <!-- th com scope="row" -->
+                        <th scope="row">Fritar hambúrgue de "siri"</th>
+                        <td>Mestre</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tiro ao alvo em movimento</th>
+                        <td>Iniciante</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Pescar águas-vivas de duas pernas</th>
+                        <td>Avançado</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Dirigir van carregando carne</th>
+                        <td>Avançado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- seção iframe -->
+        <section id="video-favorito">
+            <h2>Nosso Vídeo Favorito!</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/nbgwx1ec-7g?si=3AztMP9_Rw2ZzJIa"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/2PC0lm0dE4E?si=Noo8-FwhUAJbKra1"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+        <section id="links">
+            <h3>Links Úteis</h3>
+            <!-- aside -->
+            <aside>
+                <p>
+                    Você pode me encontrar no <a href="https://www.youtube.com/results?search_query=bob+esponja"
+                        target="_blank">Youtube</a>
+                </p>
+                <p>
+                    Click aqui <a href="https://cat-bounce.com/" target="_blank">Nada suspeito</a>
+                </p>
+                <p>
+                    Diversão garantida <a href="https://optical.toys/" target="_blank">Só um carro</a>
+                </p>
+                <p>
+                    Olá amigo <a href="https://pointerpointer.com/" target="_blank">Quem é aquele ?</a>
+                </p>
+                <p>
+                    Ѫё д $ёц ёпдёяёѳ <a href="https://puginarug.com/" target="_blank">:-:</a>
+                </p>
+                <p>
+                    รคק๏ ๔є קคггเlђค ? <a href="https://www.youtube.com/watch?v=GRhShO7smiw" target="_blank">Um dia
+                        feliz</a>
+                </p>
+            </aside>
+        </section>
+
+        <!-- div contato-container para flexbox -->
+        <div class="contato-container">
+
+            <!-- lado esquerdo: foto -->
+            <div class="contato-item foto-box" id="minhas-fotos">
+                <h2>Minhas Fotos</h2>
+                <!-- RETORNO AO CÓDIGO FUNCIONAL -->
+                <img src="imagens/bob2.jpg" alt="Uma foto minha lendo meus emails" width="300" height="200">
+                <img src="imagens/Spongebob-real-life.jpg" alt="Uma foto minha feliz" width="300" height="200">
+                <img src="imagens/25404810.jpg" alt="Uma foto minha com meu amigo" width="300" height="200">
+            </div>
+
+            <!-- lado direito: formulário -->
+            <div class="contato-item formulario-box">
+                <section id="contato">
+                    <h2>Entre em Contato</h2>
+                </section>
+
+                <!-- form -->
+                <form>
+                    <!-- div form-group para alinhamento flex -->
+                    <div class="form-group">
+                        <label for="nome">Seu Nome:</label>
+                        <!-- input required -->
+                        <input type="text" id="nome" name="nome" placeholder="Bob Esponja" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Seu Email:</label>
+                        <!-- input type="email" e required -->
+                        <input type="email" id="email" name="email" placeholder="BobEsponja@gmail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="senha">Sua Senha:</label>
+                        <input type="password" id="senha" name="senha" placeholder="Gary123">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefone">Seu Telefone:</label>
+                        <!-- input com pattern e required -->
+                        <input type="tel" id="telefone" name="telefone" placeholder="Ex: 99 99999-9999"
+                            pattern="[0-9]{2} [0-9]{5}-[0-9]{4}" required>
+                    </div>
+
+                    <!-- campos de opção -->
+                    <h3>Já foi a Fenda do Biquini?</h3>
+                    <label for="sim">Sim</label>
+                    <input type="checkbox" id="sim" name="queston1" value="sim">
+
+                    <label for="nao">Não</label>
+                    <input type="checkbox" id="nao" name="question1" value="não">
+
+                    <label for="mesagem">Sua opinião</label><br>
+                    <!-- textarea required -->
+                    <textarea id="mensagem" name="mensagem" rows="4" cols="50" placeholder="Opinião"
+                        required></textarea>
+
+                    <!-- button type="submit" -->
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <address>
+            <p>Página criada por Darllan &copy; 2025</p>
+        </address>
+    </footer>
+</body>
+
+</html>
